@@ -5,3 +5,6 @@ Design goals for this application include:
 * Parse data file and show object tree structure
 * (stretch goal) Allow in-place edits to existing fields
 * (stretch goal) Allow insertion of new objects into the tree
+
+Concept visualization:
+[[res/BfdmConcept.png|ALT=GUI Concept]]
