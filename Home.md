@@ -1,3 +1,5 @@
+**Development Stage:** Design
+
 # Overview
 ## Binary Format Data Modeler
 
