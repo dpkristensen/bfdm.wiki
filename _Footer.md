@@ -1,5 +1,5 @@
 <p align="center">
 Copyright 2018 Garmin Ltd, or its subsidiaries.<br>
-<a href="#">Software License</a> |
-<a href="#">Contributor License Agreement</a>
+<a href="LICENSE">Software License</a> |
+<a href="CLA">Contributor License Agreement</a>
 </p>
