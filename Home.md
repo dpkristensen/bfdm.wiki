@@ -12,3 +12,4 @@ This is a [[Data Definition Language|https://en.wikipedia.org/wiki/Data_definiti
 # More Info
 
 * [[High Level Design]]
+* [[BFSDL Specification]]
