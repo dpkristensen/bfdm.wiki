@@ -1,5 +1,7 @@
 # Component Architecture
 
-<div class="image">
-  <img src="./res/Architecture.svg" alt="Component Architecture"/>
-</div>
+[[res/Architecture.png|ALT=Component Architecture]]
+
+Click to learn more about each component:
+* [[Component:Bfdm]] - GUI application
+* [[Component:Bfdm]] - GUI application
