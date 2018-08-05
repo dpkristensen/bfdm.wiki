@@ -1,4 +1,4 @@
-This application extends [[component:BfdpLib]] to provide a hookable command-line interface.
+This application extends [[Component BfdpLib]] to provide a hookable command-line interface.
 
 Design goals for this application are to include the following output types at a minimum:
 * Raw text dump
